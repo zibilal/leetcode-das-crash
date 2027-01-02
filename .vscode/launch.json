@@ -18,6 +18,14 @@
             "program": "${workspaceRoot}/<your program>",
             "args": [],
             "cwd": "${workspaceRoot}"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "name": "Rust: current file",
+            "program": "${workspaceFolder}/build/${fileBasenameNoExtension}",
+            "cwd": "${workspaceFolder}",
+            "preLaunchTask": "rustc: build current file"
         }
     ]
 }

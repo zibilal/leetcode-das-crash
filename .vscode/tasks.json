@@ -1,0 +1,11 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "rustc: build current file",
+            "type": "shell",
+            "command": "mkdir -p '${workspaceFolder}/build' && rustc --edition 2021 -g '${file}' -o '${workspaceFolder}/build/${fileBasenameNoExtension}'",
+            "problemMatcher": ["$rustc"]
+        }
+    ]
+}
